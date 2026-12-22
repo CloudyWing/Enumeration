@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.1 (2026-12-23)
+
+### Security
+
+- `CloudyWing.Enumeration.Json` 的 `netstandard2.0` 目標相依的 `System.Text.Json` 由 10.0.8 升級至 10.0.16，避開高嚴重性弱點 [GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg)。`net10.0` 目標使用執行階段內建的版本，相依性不變。
+
 ## v0.3.0 (2026-11-09)
 
 ### Breaking Changes
