@@ -280,7 +280,7 @@ Analyzer 以 `Microsoft.CodeAnalysis.CSharp` 4.8.0 建置，需要 Roslyn 4.8 �
 | --- | --- |
 | `CloudyWing.Enumeration` | 列舉基底類別、查找 API、Fluent 條件判斷與 `TypeConverter`，支援 .NET Standard 2.0、.NET Framework 4.5 與 .NET 10。 |
 | `CloudyWing.Enumeration.Calendars` | 月份（`Month`）與星期（`WeekDay`）列舉，支援循環位移運算，目標框架同核心套件。 |
-| `CloudyWing.Enumeration.Json` | System.Text.Json 轉換器，支援 .NET Standard 2.0 與 .NET 10；.NET Standard 2.0 目標相依 `System.Text.Json` 10.0.8 以上。 |
+| `CloudyWing.Enumeration.Json` | System.Text.Json 轉換器，支援 .NET Standard 2.0 與 .NET 10；.NET Standard 2.0 目標相依 `System.Text.Json` 10.0.16 以上。 |
 | `CloudyWing.Enumeration.Analyzers` | Roslyn Analyzer，編譯時偵測重複 Value、重複 Name 與 public 建構子；目標框架為 .NET Standard 2.0，編譯器需求見 [Analyzer](#analyzer)。 |
 
 各套件以 NuGet 安裝：

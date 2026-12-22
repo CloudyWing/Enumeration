@@ -81,7 +81,7 @@ namespace CloudyWing.Enumeration.Tests.Abstractions {
             if (value.GetType().IsValueType) {
                 Assert.That(actual, Is.EqualTo(value));
             } else {
-                Assert.That(actual, Is.SameAs(value));
+                Assert.That((object)actual, Is.SameAs((object)value));
             }
         }
 

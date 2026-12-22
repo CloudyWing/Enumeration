@@ -33,7 +33,7 @@ public sealed class Status : EnumerationBase<Status, int> {
 | `CloudyWing.Enumeration.Json` | .NET Standard 2.0、.NET 10 | `dotnet add package CloudyWing.Enumeration.Json` |
 | `CloudyWing.Enumeration.Analyzers` | .NET Standard 2.0（Roslyn Analyzer，不影響專案本身的目標框架） | `dotnet add package CloudyWing.Enumeration.Analyzers` |
 
-`CloudyWing.Enumeration.Json` 沒有 .NET Framework 4.5 目標。其 .NET Standard 2.0 目標相依 `System.Text.Json` 10.0.8 以上，.NET 10 目標使用框架內建的 System.Text.Json。`CloudyWing.Enumeration.Analyzers` 的編譯器需求見 [Analyzer](#analyzer)。
+`CloudyWing.Enumeration.Json` 沒有 .NET Framework 4.5 目標。其 .NET Standard 2.0 目標相依 `System.Text.Json` 10.0.16 以上，.NET 10 目標使用框架內建的 System.Text.Json。`CloudyWing.Enumeration.Analyzers` 的編譯器需求見 [Analyzer](#analyzer)。
 
 ## Fluent 條件判斷
 
@@ -60,7 +60,7 @@ status.When(Status.Active).Then(() => Activate())
 dotnet add package CloudyWing.Enumeration.Json
 ```
 
-`CloudyWing.Enumeration.Json` 的 .NET Standard 2.0 目標相依 `System.Text.Json` 10.0.8 以上，.NET 10 目標使用框架內建的 System.Text.Json。
+`CloudyWing.Enumeration.Json` 的 .NET Standard 2.0 目標相依 `System.Text.Json` 10.0.16 以上，.NET 10 目標使用框架內建的 System.Text.Json。
 
 `EnumerationJsonConverter<TEnum, TValue>` 處理單一列舉型別，`EnumerationJsonConverterFactory` 處理所有列舉型別。兩者都可以 `EnumerationJsonFormat` 選擇以 Value 或 Name 序列化，預設為 Value。
 
