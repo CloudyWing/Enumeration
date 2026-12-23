@@ -17,3 +17,13 @@ updates:
       nuget:
         patterns:
           - '*'
+    ignore:
+      # Roslyn 版本決定分析器可載入的最低編譯器版本，由人工決定升級時機。
+      - dependency-name: Microsoft.CodeAnalysis.CSharp
+        update-types:
+          - version-update:semver-major
+          - version-update:semver-minor
+          - version-update:semver-patch
+      - dependency-name: System.Text.Json
+        update-types:
+          - version-update:semver-major
